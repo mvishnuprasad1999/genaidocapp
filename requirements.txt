@@ -1,0 +1,12 @@
+flask
+langchain
+langchain_community
+langchain-core
+langsmith
+ollama
+pypdf
+python-dotenv
+faiss-cpu
+uvicorn
+langchain-ollama
+flask_cors
